@@ -1,0 +1,32 @@
+{"properties": [
+  {
+    "name": "aesAuthKey",
+    "type": "java.lang.String",
+    "description": "AES Encryption key"
+  },
+  {
+    "name": "jwt.secret.key",
+    "type": "java.lang.String",
+    "description": "JWT secret to sign the token"
+  },
+  {
+    "name": "jwt.expiration.time",
+    "type": "java.lang.String",
+    "description": "Expiration time for JWT Token"
+  },
+  {
+    "name": "splus.usermanagement.service",
+    "type": "java.lang.String",
+    "description": "User Management service endpoint"
+  },
+  {
+    "name": "auth.cookie.https",
+    "type": "java.lang.String",
+    "description": "Auth token cookie secure flag"
+  },
+  {
+    "name": "auth.cookie.sameSite",
+    "type": "java.lang.String",
+    "description": "Auth token cookie same site attribute"
+  }
+]}
